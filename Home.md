@@ -17,8 +17,6 @@ Authors:
 # GitHub Structure:
 - `.gitignore`
 - `README.md`
-- Sources
-  - Downloaded copies of all of the sources
 - Research Paper
   - All of the TeX files used for the papers published by this project
 
