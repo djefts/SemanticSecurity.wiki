@@ -58,8 +58,8 @@ The separate tasks and deliverables can be seen in the table below:
 | 16 | Write Software Design Specification document                                                                        |            |
 | 17 | Research Security Question Generators (Machine Learning?)                                                           |            |
 | 18 | Integrate Software to Create Security Questions Manual user verification of valid/applicable questions RDF          |            |
-| 19 | Completed Project                                                                                                   | 12/10/2021 |
-| 20 | Write Paper                                                                                                         |            |
+| 19 | Completed Project                                                                                                   |  9/1/2021  |
+| 20 | Write Paper                                                                                                         |  9/13/2021 |
 | 21 | Graduate                                                                                                            | 12/20/2021 |
 | 22 | Get Published                                                                                                       |            |
 
