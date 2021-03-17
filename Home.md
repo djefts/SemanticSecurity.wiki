@@ -8,7 +8,7 @@ Authors:
 - Timothy Elvira
 - [Tayler King](https://www.github.com/PikaChuBolt)
 - [Juan Ortiz Couder](https://www.github.com/ortizcoj)
-- [Mark Frees](markwfrees@gmail.com)
+- [Mark Frees](https://github.com/SHOTOVERICE)
 
 ### Our [Google Drive!](https://drive.google.com/drive/folders/1TOb86w2pzIVxBGaj5kioa04Dg67DQrcp?usp=sharing)
 
