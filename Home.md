@@ -1,4 +1,4 @@
-# Welcome to the wiki!
+# Welcome to the Semantic Security wiki!
 
 ## Semantic Security: Leveraging Web User Analysis through Ontologies to Intelligently Generate Reliable Security Questions
 
