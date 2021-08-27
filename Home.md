@@ -69,3 +69,4 @@ The separate tasks and deliverables can be seen in the table below:
 * Use pictures/videos
 * Expand to articles on the web, news sites, Google, and Wikipedia
 * Evaluate the “hackability” of users
+* Add "hackability" information into the knowledge graph as nodes -- `<Node> a sso:SecurityBreach`
